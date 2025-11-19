@@ -1,0 +1,14 @@
+D:\Users\HelloWorld\HelloWorld\bin\Debug\net9.0\HelloWorld.exe
+D:\Users\HelloWorld\HelloWorld\bin\Debug\net9.0\HelloWorld.deps.json
+D:\Users\HelloWorld\HelloWorld\bin\Debug\net9.0\HelloWorld.runtimeconfig.json
+D:\Users\HelloWorld\HelloWorld\bin\Debug\net9.0\HelloWorld.dll
+D:\Users\HelloWorld\HelloWorld\bin\Debug\net9.0\HelloWorld.pdb
+D:\Users\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.AssemblyInfoInputs.cache
+D:\Users\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.AssemblyInfo.cs
+D:\Users\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.csproj.CoreCompileInputs.cache
+D:\Users\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.dll
+D:\Users\HelloWorld\HelloWorld\obj\Debug\net9.0\refint\HelloWorld.dll
+D:\Users\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.pdb
+D:\Users\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.genruntimeconfig.cache
+D:\Users\HelloWorld\HelloWorld\obj\Debug\net9.0\ref\HelloWorld.dll
